@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faebd7;
+  color: black;
+  margin: 10px;
+}
+
+#menu {
+  background-color: brown;
+  padding: 15px;
+}
+
+#menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+h1, h2 {
+  color: brown;
+}
+
+#inicio, #produtos, #contato {
+  margin-bottom: 30px;
+}
+
+table {
+  background-color: white;
+  width: 500px;
+  text-align: center;
+}
+
+th {
+  background-color: #deb887;
+  padding: 5px;
+}
+
+td {
+  padding: 5px;
+}
+
+form {
+  background-color: #f5f5dc;
+  padding: 10px;
+  width: 300px;
+  border: 1px solid black;
+}
+
+input, textarea {
+  width: 90%;
+}
+
+#rodape {
+  background-color: brown;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
